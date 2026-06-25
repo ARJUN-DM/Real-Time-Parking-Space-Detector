@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Virtual Environments =====
+venv/
+env/
+ENV/
+.venv/
+
+# ===== IDEs / Editors =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs & Debug =====
+*.log
+*.out
+*.err
+
+# ===== Environment / Secrets =====
+.env
+.env.local
+*.pem
+*.key
+
+# ===== Project specific =====
+# Uncomment the following line if you do NOT want to track the saved slot positions
+# CarParkPos
